@@ -1,0 +1,10 @@
+[hook] Setiap pagi, Pak Rudi membayar lima orang untuk antre di warungnya, padahal warungnya sepi.
+[setup] Baksonya enak, tapi tidak ada yang berhenti. Orang hanya mau berhenti kalau sudah ada yang berhenti duluan.
+[idea] Jadi ia membayar dua puluh ribu rupiah per orang, hanya untuk berdiri di depan warungnya.
+[effect] Hari pertama, dua orang lewat ikut antre. Hari kedua, delapan orang.
+[mech] Psikolog pernah mengujinya di New York tahun 1968. Satu orang menatap jendela, empat persen pejalan kaki ikut berhenti. Lima belas orang, empat puluh persen.
+[grow] Seminggu kemudian, antrean Pak Rudi mencapai tiga puluh orang, dan hampir semuanya pembeli asli.
+[rival] Pak Beni, pemilik warung sebelah, tidak terima. Ia menyewa sepuluh joki antre untuk warungnya sendiri.
+[smell] Tapi sepuluh joki itu berdiri berjam-jam, dan yang mereka cium cuma aroma bakso Pak Rudi.
+[twist] Besok paginya, kesepuluh joki itu sudah pindah ke antrean sebelah, dan kali ini mereka membayar sendiri.
+[end] Antrean palsu cuma bisa membuat orang berhenti. Yang membuat mereka kembali tetap baksonya.
