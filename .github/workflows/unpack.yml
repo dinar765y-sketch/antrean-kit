@@ -1,0 +1,40 @@
+name: Unpack upload
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the uploaded zip into the repo
+        run: |
+          ls -la antrean-kit.zip
+          unzip -o antrean-kit.zip
+          rm antrean-kit.zip
+          mkdir -p workflows-copy
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do
+            [ -e "$f" ] || continue
+            case "$f" in *unpack*) ;; *) cp -v "$f" workflows-copy/ ;; esac
+          done
+          echo "--- repo root after unpack ---"
+          ls -la
+          echo "--- workflows ---"
+          ls -la .github/workflows/
+          echo "--- workflows-copy ---"
+          ls -la workflows-copy/
+      - name: Commit the unpacked tree
+        run: |
+          git config user.name "antrean-kit-upload"
+          git config user.email "upload@local"
+          git add -A
+          git reset -q -- .github/workflows/
+          git checkout -- .github/workflows/
+          git status --short | head -100
+          git commit -m "Unpack antrean-kit" || echo "nothing to commit"
+          git push
